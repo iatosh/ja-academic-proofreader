@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ja-academic-proofreader",
+  "version": "0.0.0",
+  "description": "日本語の学術文を添削するスキル。textlint のプリセットによる検出と，文脈を読む判定を組み合わせる。",
+  "author": { "name": "Satoshi Imamura" },
+  "repository": "https://github.com/iatosh/ja-academic-proofreader",
+  "license": "MIT",
+  "keywords": ["japanese", "academic-writing", "proofreading", "textlint"]
+}
